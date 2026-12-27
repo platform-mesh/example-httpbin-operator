@@ -1,4 +1,4 @@
-FROM kong/httpbin:latest@sha256:a6ac46531193a8009ca7d83d6a2d76b3114a7ab77c73aec5b8007c92206621f3
+FROM kong/httpbin:latest@sha256:49f52565ec05832913878bc1e93626c3d66b807f45704e100e57cd0661f32c03
 
 # Add prefix middleware for subpath deployments (HTTPBIN_PREFIX env var)
 # and custom /files endpoints
